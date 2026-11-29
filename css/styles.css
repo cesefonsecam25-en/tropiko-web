@@ -1,0 +1,462 @@
+
+
+:root {
+    --tropical: #014F3D;
+    --selva: #2E6B2F;
+    --sol: #F6A529;
+    --papaya: #EF6C00;
+    --hibisco: #C62828;
+    --hibisco-fucsia: #8E1E63;
+    --arena: #F2E6D0;
+    --oceano: #023C5A;
+    --fondo: #FDF7EA;
+    --texto: #12302a;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--texto);
+    background-color: var(--fondo);
+    padding: 0px;
+    margin: 0px;
+}
+
+img {
+    max-width: 100%;
+}
+
+h2 {
+    color: var(--tropical);
+    font-size: 1.9rem;
+    font-weight: 800;
+    margin: 0 0 0.75rem 0;
+}
+
+/* ---------- Header ---------- */
+header {
+    background-color: var(--tropical);
+    color: var(--arena);
+    border-bottom: 5px solid var(--sol);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0.75rem 0px;
+}
+
+@media (min-width:1025px) {
+    header {
+        flex-direction: row;
+        padding: 0.75rem 2rem;
+    }
+}
+
+header .brand-section {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0 1rem;
+    width: 100%;
+}
+
+header .brand-section h1 {
+    margin: 0px;
+    font-size: 1.7rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--sol);
+}
+
+header .brand-section .hmb-button {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    justify-content: center;
+    align-items: center;
+    width: 44px;
+    height: 44px;
+    margin-right: 0.5rem;
+    cursor: pointer;
+}
+
+header .brand-section .hmb-button div {
+    background-color: var(--arena);
+    border-radius: 2px;
+    height: 4px;
+    width: 100%;
+}
+
+header .brand-section img {
+    width: 56px;
+    height: 56px;
+    object-fit: contain;
+}
+
+header nav {
+    display: flex;
+    width: 100%;
+    align-items: center;
+}
+
+header nav.hidden {
+    display: none;
+}
+
+header nav ul {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    list-style: none;
+    align-items: center;
+    padding: 0px;
+    margin: 0px;
+    width: 100%;
+}
+
+header nav ul li {
+    width: 100%;
+}
+
+header nav ul li a {
+    display: inline-block;
+    width: 100%;
+    color: var(--arena);
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid rgba(242, 230, 208, 0.25);
+}
+
+@media (min-width:700px) {
+    header {
+        flex-direction: row;
+        padding: 0.75rem 1rem;
+    }
+    header .brand-section {
+        width: auto;
+    }
+    header nav {
+        width: initial;
+    }
+    header nav.hidden {
+        display: flex;
+    }
+    header .brand-section .hmb-button {
+        display: none;
+    }
+    header nav ul {
+        width: initial;
+        flex-direction: row;
+    }
+    header nav ul li {
+        width: initial;
+    }
+    header nav ul li a {
+        border-bottom: none;
+        border-radius: 8px;
+        padding: 0.5rem 0.75rem;
+        font-size: 0.9rem;
+    }
+}
+
+header nav ul li a:hover {
+    background-color: var(--selva);
+    color: var(--sol);
+}
+
+/* ---------- Contenedores ---------- */
+.container {
+    max-width: 1120px;
+    margin: 1rem auto;
+    padding: 1rem;
+}
+
+article {
+    padding: 1rem;
+}
+
+article h2 {
+    margin-top: 0px;
+}
+
+.btn,
+.hero-text a {
+    display: inline-block;
+    text-decoration: none;
+    font-weight: 700;
+    color: var(--tropical);
+    background-color: var(--sol);
+    padding: 0.8rem 1.6rem;
+    border-radius: 24px;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover,
+.hero-text a:hover {
+    background-color: var(--papaya);
+    color: #fff;
+}
+
+/* ---------- Hero ---------- */
+.hero-panel {
+    background-color: var(--fondo);
+}
+
+.hero-panel .container {
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+
+.hero-text {
+    padding: 0.5rem;
+}
+
+.hero-text .eyebrow {
+    margin: 0 0 0.5rem 0;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--papaya);
+}
+
+.hero-text h2 {
+    font-size: clamp(2rem, 8vw, 3.6rem);
+    line-height: 1.1;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+}
+
+.hero-text h2 span {
+    color: var(--hibisco);
+}
+
+.hero-text p {
+    font-size: 1.1rem;
+}
+
+.hero-logo {
+    width: min(70%, 340px);
+    margin-top: 1rem;
+}
+
+/* ---------- Catálogo ---------- */
+.catalogo {
+    background-color: var(--arena);
+}
+
+.catalogo .intro {
+    margin-top: 0px;
+}
+
+.catalogo h3 {
+    color: var(--oceano);
+    margin: 1.5rem 0 0.75rem 0;
+}
+
+.chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    list-style: none;
+    padding: 0px;
+    margin: 0px;
+}
+
+.chip {
+    padding: 0.5rem 1.1rem;
+    border-radius: 999px;
+    font-weight: 700;
+    color: #fff;
+}
+
+.chip.manzana { background-color: var(--selva); }
+.chip.fresa { background-color: var(--hibisco); }
+.chip.mango { background-color: var(--sol); color: var(--tropical); }
+.chip.durazno { background-color: var(--papaya); }
+.chip.arandano { background-color: var(--oceano); }
+.chip.extra {
+    background-color: transparent;
+    color: var(--hibisco-fucsia);
+    border: 2px solid var(--hibisco-fucsia);
+}
+
+.card-holder {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.card {
+    width: 100%;
+    background-color: #fff;
+    border: 1px solid #d8c9a8;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(1, 79, 61, 0.15);
+}
+
+@media (min-width:700px) {
+    .card {
+        width: calc((100% - 2rem) / 3);
+    }
+}
+
+.card .card-header {
+    background-color: var(--tropical);
+    color: var(--sol);
+    font-size: 2.6rem;
+    font-weight: 900;
+    text-align: center;
+    padding: 1rem;
+}
+
+.card [data-role="card-body"] {
+    padding: 1rem;
+    text-align: center;
+}
+
+.card [data-role="card-body"].suggested {
+    background-color: var(--sol);
+}
+
+.card [data-role="card-body"] h3 {
+    margin: 0px;
+    color: var(--tropical);
+}
+
+.card [data-role="card-body"] p {
+    margin: 0.25rem 0 0.5rem 0;
+}
+
+.card [data-role="card-body"] em {
+    display: block;
+    font-style: normal;
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--tropical);
+}
+
+/* ---------- Lema ---------- */
+.lema {
+    background-color: var(--tropical);
+    color: var(--sol);
+    text-align: center;
+    padding: 2.5rem 1rem;
+    text-transform: uppercase;
+    line-height: 1.1;
+}
+
+.lema h2 {
+    color: var(--sol);
+    font-size: clamp(2rem, 9vw, 4rem);
+    font-weight: 800;
+    margin: 0px;
+}
+
+.lema p {
+    margin: 0px;
+    font-size: clamp(1.4rem, 6vw, 3.2rem);
+}
+
+.lema .w300 { font-weight: 300; }
+.lema .w500 { font-weight: 500; }
+.lema .w600 { font-weight: 600; }
+.lema .w700 { font-weight: 700; }
+.lema .w800 { font-weight: 800; }
+.lema .w900 { font-weight: 900; }
+
+/* ---------- Ubicación ---------- */
+.ubicacion {
+    background-color: #fff;
+}
+
+.ubicacion .container {
+    margin: 0 auto;
+}
+
+.ubicacion p {
+    margin: 0 0 1rem 0;
+}
+
+.ubicacion .map-box img {
+    display: block;
+    width: 100%;
+    border-radius: 14px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+}
+
+/* ---------- Footer ---------- */
+footer {
+    background-color: var(--tropical);
+    color: var(--arena);
+    border-top: 5px solid var(--sol);
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 2rem 1.5rem;
+}
+
+footer h3 {
+    margin: 0 0 0.5rem 0;
+    font-size: 1.1rem;
+    color: var(--sol);
+}
+
+footer ul {
+    list-style: none;
+    padding: 0px;
+    margin: 0px;
+}
+
+footer ul li {
+    padding: 0.25rem 0;
+}
+
+footer a {
+    color: var(--arena);
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: var(--sol);
+    text-decoration: underline;
+}
+
+footer .footer-brand img {
+    width: 72px;
+    height: 72px;
+    object-fit: contain;
+}
+
+footer .footer-brand h3 {
+    font-size: 1.4rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+footer .footer-brand p {
+    margin: 0.25rem 0 0 0;
+}
+
+footer .footer-copy {
+    font-size: 0.85rem;
+    opacity: 0.8;
+}
+
+@media (min-width:768px) {
+    footer {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 2rem;
+    }
+    footer > div {
+        flex: 1;
+    }
+}
