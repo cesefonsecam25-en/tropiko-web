@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <title>Catálogo y Programas | Tropiko</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/grid.css" />
+    <script src="javascript/script.js"></script>
+</head>
+
+<body>
+    <header>
+        <div class="brand-section">
+            <button type="button" class="hmb-button" aria-label="Abrir menú">
+                <div></div>
+                <div></div>
+                <div></div>
+            </button>
+            <a href="Tropiko.html" class="brand-link">
+                <img src="imgs/Logo.jpg" alt="Logo de Tropiko" />
+                <h1>Tropiko</h1>
+            </a>
+        </div>
+        <nav class="hidden">
+            <ul>
+                <li><a href="Tropiko.html">Inicio</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="programas.html" class="active">Catálogo</a></li>
+                <li><a href="como-ayudar.html">Catering</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="eventos.html">Eventos</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="donaciones.html">Pedidos</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <h2>Nuestras Líneas y Catálogo</h2>
+            <p>Personaliza tu bebida paso a paso o descubre nuestros programas de bebidas para cada ocasión.</p>
+        </section>
+
+        <section class="catalogo" id="configuradorSoda">
+            <div class="container">
+                <div style="background-color: #fff; border: 2px solid var(--tropical); 
+                border-radius: 14px; padding: 1.5rem 1.75rem; margin-bottom: 1.5rem; 
+                box-shadow: 0 4px 12px rgba(1, 79, 61, 0.12);">
+                    <h2 style="margin-top: 0;">Arma tu soda</h2>
+                    <p>Haz clic en tu sabor, agrega tus extras y selecciona el tamaño para calcular tu bebida al instante.</p>
+
+                    <h3>1. Elige tu sabor</h3>
+                    <ul class="chips">
+                        <li class="chip manzana selected" data-tipo="sabor" data-valor="Manzana verde">Manzana verde</li>
+                        <li class="chip fresa" data-tipo="sabor" data-valor="Fresa">Fresa</li>
+                        <li class="chip mango" data-tipo="sabor" data-valor="Mango">Mango</li>
+                        <li class="chip durazno" data-tipo="sabor" data-valor="Durazno">Durazno</li>
+                        <li class="chip arandano" data-tipo="sabor" data-valor="Arándano">Arándano</li>
+                    </ul>
+
+                    <h3>2. Agrégale extras (opcional)</h3>
+                    <ul class="chips">
+                        <li class="chip extra" data-tipo="extra" data-valor="Gomitas" data-precio="10">Gomitas (+L10)</li>
+                        <li class="chip extra" data-tipo="extra" data-valor="Borde de Tajín" data-precio="5">Borde de Tajín (+L5)</li>
+                    </ul>
+
+                    <h3>3. Escoge tu tamaño</h3>
+                    <section class="card-holder">
+                        <div data-role="card" class="card">
+                            <div data-role="card-header" class="card-header">12 oz</div>
+                            <div data-role="card-body">
+                                <h3>Chica</h3>
+                                <p>Ideal para un antojo rápido.</p>
+                                <em>L45.00</em>
+                            </div>
+                            <div data-role="card-footer">
+                                <button type="button" class="btn" data-tipo="tamano" data-valor="12 oz" data-precio="45">Seleccionar 12 oz</button>
+                            </div>
+                        </div>
+                        <div data-role="card" class="card">
+                            <div data-role="card-header" class="card-header">16 oz</div>
+                            <div data-role="card-body" class="suggested">
+                                <h3>Mediana</h3>
+                                <p>La más pedida para el calor.</p>
+                                <em>L60.00</em>
+                            </div>
+                            <div data-role="card-footer">
+                                <button type="button" class="btn" data-tipo="tamano" data-valor="16 oz" data-precio="60">Seleccionar 16 oz</button>
+                            </div>
+                        </div>
+                        <div data-role="card" class="card">
+                            <div data-role="card-header" class="card-header">20 oz</div>
+                            <div data-role="card-body">
+                                <h3>Grande</h3>
+                                <p>Para los que no se conforman.</p>
+                                <em>L70.00</em>
+                            </div>
+                            <div data-role="card-footer">
+                                <button type="button" class="btn" data-tipo="tamano" data-valor="20 oz" data-precio="70">Seleccionar 20 oz</button>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+                <div class="resumen-soda">
+                    <div>
+                        <p><strong>Tu combinación:</strong> <span id="resumenSeleccion">Manzana verde • 16 oz (sin extras)</span></p>
+                        <p><strong>Total estimado:</strong> <span id="totalSeleccion">L60.00</span></p>
+                    </div>
+                    <a id="btnContinuarPedido" class="btn" href="donaciones.html">Ir a confirmar pedido</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="container">
+            <h2>Tabla Nutricional y Precios de Extras</h2>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Producto / Extra</th>
+                            <th>Descripción</th>
+                            <th>Porción</th>
+                            <th>Precio</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Soda Base Personalizada</td>
+                            <td>Agua carbonatada + jarabe natural a elección</td>
+                            <td>12 / 16 / 20 oz</td>
+                            <td>L45 - L70</td>
+                        </tr>
+                        <tr>
+                            <td>Extra Gomitas</td>
+                            <td>Mix de gomitas frutales y ácidas</td>
+                            <td>35 g</td>
+                            <td>+ L10.00</td>
+                        </tr>
+                        <tr>
+                            <td>Borde de Tajín</td>
+                            <td>Escarchado con limón natural y chile en polvo</td>
+                            <td>1 vaso</td>
+                            <td>+ L5.00</td>
+                        </tr>
+                        <tr>
+                            <td>Doble Sabor (Mix)</td>
+                            <td>Combinación de 2 jarabes tropicales</td>
+                            <td>2 onzas</td>
+                            <td>+ L8.00</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="4">Todos nuestros jarabes se preparan diariamente con fruta seleccionada</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <aside class="loader">
+        <div class="spinner">&nbsp;</div>
+    </aside>
+
+    <footer>
+        <div class="footer-brand">
+            <img src="imgs/Logo.jpg" alt="Logo de Tropiko" />
+            <h3>Tropiko</h3>
+            <p>Sodas artesanales personalizables.</p>
+            <p>Las Colinas, Tegucigalpa, Honduras</p>
+            <p class="footer-copy">Copyright &copy; 2026 Tropiko</p>
+        </div>
+        <div class="footer-social">
+            <h3>Síguenos</h3>
+            <ul>
+                <li><a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a></li>
+                <li><a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a></li>
+                <li><a href="https://tiktok.com" target="_blank" rel="noopener">TikTok</a></li>
+                <li><a href="https://wa.me/50400000000" target="_blank" rel="noopener">WhatsApp</a></li>
+            </ul>
+        </div>
+        <nav class="footer-nav" aria-label="Menú secundario">
+            <h3>Navegación</h3>
+            <ul>
+                <li><a href="Tropiko.html">Inicio</a></li>
+                <li><a href="nosotros.html">Acerca de Nosotros</a></li>
+                <li><a href="programas.html">Catálogo y Programas</a></li>
+                <li><a href="como-ayudar.html">Eventos y Catering</a></li>
+                <li><a href="galeria.html">Galería de Fotos</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="eventos.html">Calendario de Eventos</a></li>
+                <li><a href="contacto.html">Contáctenos</a></li>
+                <li><a href="donaciones.html">Pedidos en Línea</a></li>
+                <li><a href="faq.html">Preguntas Frecuentes</a></li>
+            </ul>
+        </nav>
+    </footer>
+</body>
+
+</html>
