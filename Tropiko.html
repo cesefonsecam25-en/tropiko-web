@@ -5,186 +5,188 @@
     <title>Tropiko | Sodas artesanales personalizables</title>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Tropiko: sodas artesanales personalizables. Sabores tropicales, hechas pal' calor. Encuéntranos en ferias y eventos.">
-
-    
+    <meta name="description" content="Tropiko: sodas artesanales personalizables. Sabores tropicales, hechas pal' calor.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-
     <link rel="stylesheet" href="css/styles.css" />
     <link rel="stylesheet" href="css/grid.css" />
     <script src="javascript/script.js"></script>
+    <script src="javascript/carrusel.js"></script>
 </head>
 
 <body>
     <header>
         <div class="brand-section">
-            <div class="hmb-button">
+            <button type="button" class="hmb-button" aria-label="Abrir menú">
                 <div></div>
                 <div></div>
                 <div></div>
-            </div>
-            <img src="img/logo-claro.png" alt="Logo de Tropiko" />
-            <h1>Tropiko</h1>
+            </button>
+            <a href="Tropiko.html" class="brand-link">
+                <img src="imgs/Logo.jpg" alt="Logo de Tropiko" />
+                <h1>Tropiko</h1>
+            </a>
         </div>
         <nav class="hidden">
             <ul>
-                
-                <li><a href="index.html">Inicio</a></li>
-                <li><a href="#catalogo">Catálogo</a></li>
-                <li><a href="#">Servicios</a></li>
-                <li><a href="#">Reseñas</a></li>
-                <li><a href="#ubicacion">Ubicación</a></li>
-                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="Tropiko.html" class="active">Inicio</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="programas.html">Catálogo</a></li>
+                <li><a href="como-ayudar.html">Catering</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="eventos.html">Eventos</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="donaciones.html">Pedidos</a></li>
+                <li><a href="faq.html">FAQ</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
-        <section data-role="hero" class="hero-panel">
-            <div class="container">
-                <div class="grid">
-                    <div class="row">
-                        <div class="col-12 col-m-7 full-center">
-                            <div data-role="hero-cta" class="hero-text">
-                                <p class="eyebrow">Sabores tropicales</p>
-                                <h2>Sodas artesanales <span>personalizables</span></h2>
-                                <p>Hechas pal' calor. Encuéntranos en ferias y eventos.</p>
-                                <a href="#catalogo">Arma tu soda</a>
-                            </div>
-                        </div>
-                        <div class="col-12 col-m-5 full-center">
-                            <img class="hero-logo" src="img/logo-oscuro.png" alt="Sol, palmera, ola y flor de hibisco: logo de Tropiko" />
-                        </div>
+        <section class="carrusel">
+            <div class="cinta">
+                <section data-role="hero" class="hero-panel slide">
+                    <picture>
+                        <source srcset="https://picsum.photos/id/429/1300/640" media="(min-width:1025px)" />
+                        <img src="https://picsum.photos/id/429/640/640" alt="Sodas tropicales refrescantes" />
+                    </picture>
+                    <div data-role="hero-cta" class="hero-card">
+                        <h2>Sodas artesanales personalizables</h2>
+                        <p>Hechas pal' calor. Elige tu sabor, tamaño y extras favoritos.</p>
+                        <a href="programas.html">Arma tu soda</a>
+                    </div>
+                </section>
+                <section data-role="hero" class="hero-panel slide">
+                    <picture>
+                        <source srcset="https://picsum.photos/id/1080/1300/640" media="(min-width:1025px)" />
+                        <img src="https://picsum.photos/id/1080/640/640" alt="Frutas frescas tropicales" />
+                    </picture>
+                    <div data-role="hero-cta" class="hero-card">
+                        <h2>Sabores 100% Tropicales</h2>
+                        <p>Manzana verde, fresa, mango, durazno y arándano con borde de Tajín.</p>
+                        <a href="galeria.html">Ver galería</a>
+                    </div>
+                </section>
+                <section data-role="hero" class="hero-panel slide">
+                    <picture>
+                        <source srcset="https://picsum.photos/id/292/1300/640" media="(min-width:1025px)" />
+                        <img src="https://picsum.photos/id/292/640/640" alt="Ferias y eventos en Tegucigalpa" />
+                    </picture>
+                    <div data-role="hero-cta" class="hero-card">
+                        <h2>Encuéntranos en Las Colinas</h2>
+                        <p>Visítanos junto a OchoOcho o contrátanos para tus eventos.</p>
+                        <a href="eventos.html">Próximos eventos</a>
+                    </div>
+                </section>
+            </div>
+        </section>
+
+        <section class="container">
+            <div class="grid">
+                <div class="row">
+                    <div class="col-12 col-m-7 full-center">
+                        <article>
+                            <h2>¿Qué es Tropiko?</h2>
+                            <p>Tropiko nace en Tegucigalpa con una misión clara: refrescar tus días con sodas artesanales hechas al momento y personalizadas a tu gusto.</p>
+                            <p>Combina tus jarabes frutales favoritos, agrega gomitas dulces o ácidas y corona tu vaso con un borde de Tajín.</p>
+                            <a class="btn" href="nosotros.html">Conoce nuestra historia</a>
+                        </article>
+                    </div>
+                    <div class="col-12 col-m-5 full-center">
+                        <img src="imgs/Logo.jpg" alt="Logo de Tropiko" style="max-width: 280px; border-radius: 50%; border: 4px solid var(--tropical);" />
                     </div>
                 </div>
             </div>
         </section>
 
-        <section id="catalogo" class="catalogo">
+        <section class="catalogo">
             <div class="container">
-                <h2>Arma tu soda</h2>
-                <p class="intro">Bebidas a base de soda con el saborizante que tú quieras. Elige tu sabor, tu tamaño y
-                    ponle extras.</p>
-
-                <h3>1. Elige tu sabor</h3>
-                <ul class="chips">
-                    <li class="chip manzana">Manzana verde</li>
-                    <li class="chip fresa">Fresa</li>
-                    <li class="chip mango">Mango</li>
-                    <li class="chip durazno">Durazno</li>
-                    <li class="chip arandano">Arándano</li>
-                </ul>
-
-                <h3>2. Agrégale extras</h3>
-                <ul class="chips">
-                    <li class="chip extra">Gomitas</li>
-                    <li class="chip extra">Borde de Tajín</li>
-                </ul>
-
-                <h3>3. Escoge tu tamaño</h3>
-                <section class="card-holder">
+                <h2>Noticias y Eventos Recientes</h2>
+                <div class="card-holder">
                     <div data-role="card" class="card">
-                        <div data-role="card-header" class="card-header">12 oz</div>
+                        <div data-role="card-header" class="card-header">
+                            <img src="https://picsum.photos/id/425/400/250" alt="Feria Emprendedora" />
+                        </div>
                         <div data-role="card-body">
-                            <h3>Chica</h3>
-                            <p>Ideal para un antojo rápido.</p>
-                            <em>L45.00</em>
+                            <h3>Feria Bazar Tegus</h3>
+                            <p>Este sábado estaremos sirviendo ediciones especiales de Mango-Tajín en Plaza Miraflores.</p>
+                        </div>
+                        <div data-role="card-footer">
+                            <a class="btn" href="eventos.html">Ver calendario</a>
                         </div>
                     </div>
                     <div data-role="card" class="card">
-                        <div data-role="card-header" class="card-header">16 oz</div>
-                        <div data-role="card-body" class="suggested">
-                            <h3>Mediana</h3>
-                            <p>La más pedida para el calor.</p>
-                            <em>L60.00</em>
+                        <div data-role="card-header" class="card-header">
+                            <img src="https://picsum.photos/id/431/400/250" alt="Alianza OchoOcho" />
                         </div>
-                    </div>
-                    <div data-role="card" class="card">
-                        <div data-role="card-header" class="card-header">20 oz</div>
                         <div data-role="card-body">
-                            <h3>Grande</h3>
-                            <p>Para los que no se conforman.</p>
-                            <em>L70.00</em>
+                            <h3>Punto Fijo en Las Colinas</h3>
+                            <p>Ya puedes disfrutar de todas nuestras combinaciones todos los días junto a OchoOcho.</p>
+                        </div>
+                        <div data-role="card-footer">
+                            <a class="btn" href="contacto.html">Cómo llegar</a>
                         </div>
                     </div>
-                </section>
+                    <div data-role="card" class="card">
+                        <div data-role="card-header" class="card-header">
+                            <img src="https://picsum.photos/id/488/400/250" alt="Nuevo sabor Arándano" />
+                        </div>
+                        <div data-role="card-body">
+                            <h3>Nuevo Sabor: Arándano</h3>
+                            <p>Llegó el sabor más pedido por nuestros clientes. Pruébalo en tamaño 16 oz o 20 oz.</p>
+                        </div>
+                        <div data-role="card-footer">
+                            <a class="btn" href="programas.html">Ver menú</a>
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
 
         <section class="lema" aria-label="Lema de Tropiko">
             <h2>Tropiko</h2>
             <p class="w300">Hechas pal' calor</p>
-            <p class="w500" aria-hidden="true">Hechas pal' calor</p>
             <p class="w600" aria-hidden="true">Hechas pal' calor</p>
-            <p class="w700" aria-hidden="true">Hechas pal' calor</p>
-            <p class="w800" aria-hidden="true">Hechas pal' calor</p>
             <p class="w900" aria-hidden="true">Hechas pal' calor</p>
-        </section>
-
-        <section id="nosotros" class="container">
-            <div class="grid">
-                <div class="row">
-                    <div class="col-12 col-m-6">
-                        <article>
-                            <h2>Sobre Tropiko</h2>
-                            <p>Tropiko es un negocio de sodas artesanales personalizables. Tú escoges el sabor
-                                (manzana verde, fresa, mango, durazno o arándano), le agregas gomitas si quieres y lo
-                                pides con borde de Tajín.</p>
-                            <p>Sabores tropicales, hechas pal' calor.</p>
-                        </article>
-                    </div>
-                    <div class="col-12 col-m-6">
-                        <article>
-                            <h2>Encuéntranos</h2>
-                            <p>Estamos en ferias y eventos. También nos encuentras en Las Colinas, Tegucigalpa,
-                                donde trabajamos junto a OchoOcho (una empresa independiente).</p>
-                            <a class="btn" href="#ubicacion">Ver mapa</a>
-                        </article>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="ubicacion" class="ubicacion">
-            <div class="container">
-                <h2>Ubicación</h2>
-                <p>Las Colinas, Tegucigalpa, cerca de Mall Plaza Miraflores.</p>
-                <div class="map-box">
-                    <img src="img/Mapa_Tropiko.png" alt="Mapa de ubicación de Tropiko en Las Colinas" />
-                </div>
-            </div>
         </section>
     </main>
 
+    <aside class="loader">
+        <div class="spinner">&nbsp;</div>
+    </aside>
+
     <footer>
         <div class="footer-brand">
-            <img src="img/logo-claro.png" alt="Logo de Tropiko" />
+            <img src="imgs/Logo.jpg" alt="Logo de Tropiko" />
             <h3>Tropiko</h3>
             <p>Sodas artesanales personalizables.</p>
             <p>Las Colinas, Tegucigalpa, Honduras</p>
             <p class="footer-copy">Copyright &copy; 2026 Tropiko</p>
         </div>
-        <div>
+        <div class="footer-social">
             <h3>Síguenos</h3>
             <ul>
-                <!-- CAMBIAR: enlaces reales a las redes -->
-                <li>Facebook</li>
-                <li>Instagram</li>
-                <li>TikTok</li>
-                <li>WhatsApp</li>
+                <li><a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a></li>
+                <li><a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a></li>
+                <li><a href="https://tiktok.com" target="_blank" rel="noopener">TikTok</a></li>
+                <li><a href="https://wa.me/50400000000" target="_blank" rel="noopener">WhatsApp</a></li>
             </ul>
         </div>
-        <nav>
-            <h3>Menú</h3>
+        <nav class="footer-nav" aria-label="Menú secundario">
+            <h3>Navegación</h3>
             <ul>
-                <li><a href="index.html">Inicio</a></li>
-                <li><a href="#catalogo">Catálogo</a></li>
-                <li><a href="#">Servicios</a></li>
-                <li><a href="#">Reseñas</a></li>
-                <li><a href="#ubicacion">Ubicación</a></li>
-                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="Tropiko.html">Inicio</a></li>
+                <li><a href="nosotros.html">Acerca de Nosotros</a></li>
+                <li><a href="programas.html">Catálogo y Programas</a></li>
+                <li><a href="como-ayudar.html">Eventos y Catering</a></li>
+                <li><a href="galeria.html">Galería de Fotos</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="eventos.html">Calendario de Eventos</a></li>
+                <li><a href="contacto.html">Contáctenos</a></li>
+                <li><a href="donaciones.html">Pedidos en Línea</a></li>
+                <li><a href="faq.html">Preguntas Frecuentes</a></li>
             </ul>
         </nav>
     </footer>
