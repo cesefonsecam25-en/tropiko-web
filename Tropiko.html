@@ -11,8 +11,8 @@
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/styles.css" />
     <link rel="stylesheet" href="css/grid.css" />
-    <script src="js/script.js"></script>
-    <script src="js/carrusel.js"></script>
+    <script src="javascript/script.js"></script>
+    <script src="javascript/carrusel.js"></script>
 </head>
 
 <body>
@@ -48,7 +48,10 @@
         <section class="carrusel">
             <div class="cinta">
                 <section data-role="hero" class="hero-panel slide">
-                    <img src="imgs/principal1.jpeg" alt="Sodas artesanales de Tropiko" />
+                    <picture>
+                        <source srcset="imgs/TRO6.jpeg" media="(min-width:1025px)" />
+                        <img src="imgs/TRO6.jpeg" alt="Sodas tropicales refrescantes" />
+                    </picture>
                     <div data-role="hero-cta" class="hero-card">
                         <h2>Sodas artesanales personalizables</h2>
                         <p>Hechas pal' calor. Elige tu sabor, tamaño y extras favoritos.</p>
@@ -56,15 +59,21 @@
                     </div>
                 </section>
                 <section data-role="hero" class="hero-panel slide">
-                    <img src="imgs/principal2.jpeg" alt="Sabores tropicales de Tropiko" />
+                    <picture>
+                        <source srcset="imgs/TRO2.jpeg" media="(min-width:1025px)" />
+                        <img src="imgs/TRO2.jpeg" alt="Frutas frescas tropicales" />
+                    </picture>
                     <div data-role="hero-cta" class="hero-card">
                         <h2>Sabores 100% Tropicales</h2>
-                        <p>Manzana verde, fresa, mango, durazno y arándano con borde de Tajín.</p>
+                        <p>Verde boom, Berry Blush, Mango Loco, Peach Sunset y Purple Waves con borde de Tajín.</p>
                         <a href="galeria.html">Ver galería</a>
                     </div>
                 </section>
                 <section data-role="hero" class="hero-panel slide">
-                    <img src="imgs/principal3.jpeg" alt="Tropiko en Las Colinas" />
+                    <picture>
+                        <source srcset="imgs/TRO13.jpeg" media="(min-width:1025px)" />
+                        <img src="imgs/TRO13.jpeg" alt="Ferias y eventos en Tegucigalpa" />
+                    </picture>
                     <div data-role="hero-cta" class="hero-card">
                         <h2>Encuéntranos en Las Colinas</h2>
                         <p>Visítanos junto a OchoOcho o contrátanos para tus eventos.</p>
@@ -98,7 +107,7 @@
                 <div class="card-holder">
                     <div data-role="card" class="card">
                         <div data-role="card-header" class="card-header">
-                            <img src="https://picsum.photos/id/425/400/250" alt="Feria Emprendedora" />
+                            <img src="imgs/TRO1.jpeg" alt="Feria Emprendedora" />
                         </div>
                         <div data-role="card-body">
                             <h3>Feria Bazar Tegus</h3>
@@ -110,7 +119,7 @@
                     </div>
                     <div data-role="card" class="card">
                         <div data-role="card-header" class="card-header">
-                            <img src="https://picsum.photos/id/431/400/250" alt="Alianza OchoOcho" />
+                            <img src="imgs/TRO5.jpeg" alt="Alianza OchoOcho" />
                         </div>
                         <div data-role="card-body">
                             <h3>Punto Fijo en Las Colinas</h3>
@@ -122,10 +131,10 @@
                     </div>
                     <div data-role="card" class="card">
                         <div data-role="card-header" class="card-header">
-                            <img src="https://picsum.photos/id/488/400/250" alt="Nuevo sabor Arándano" />
+                            <img src="imgs/TRO9.jpeg" alt="Nuevo sabor Arándano" />
                         </div>
                         <div data-role="card-body">
-                            <h3>Nuevo Sabor: Arándano</h3>
+                            <h3>Nuevo Sabor: Purple Waves</h3>
                             <p>Llegó el sabor más pedido por nuestros clientes. Pruébalo en tamaño 16 oz o 20 oz.</p>
                         </div>
                         <div data-role="card-footer">
@@ -159,7 +168,10 @@
         <div class="footer-social">
             <h3>Síguenos</h3>
             <ul>
-                <li><a href="https://www.instagram.com/tropikosodashn?hvrq=ZmwyM2hnb3hsb3Jk" target="_blank" rel="noopener">Instagram</a></li>
+                <li><a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a></li>
+                <li><a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a></li>
+                <li><a href="https://tiktok.com" target="_blank" rel="noopener">TikTok</a></li>
+                <li><a href="https://wa.me/50400000000" target="_blank" rel="noopener">WhatsApp</a></li>
             </ul>
         </div>
         <nav class="footer-nav" aria-label="Menú secundario">
