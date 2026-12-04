@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <title>Pedidos y Apoyo en Línea | Tropiko</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/grid.css" />
+    <script src="javascript/script.js"></script>
+    <script src="javascript/validator.js"></script>
+</head>
+
+<body>
+    <header>
+        <div class="brand-section">
+            <button type="button" class="hmb-button" aria-label="Abrir menú">
+                <div></div>
+                <div></div>
+                <div></div>
+            </button>
+            <a href="Tropiko.html" class="brand-link">
+                <img src="imgs/Logo.jpg" alt="Logo de Tropiko" />
+                <h1>Tropiko</h1>
+            </a>
+        </div>
+        <nav class="hidden">
+            <ul>
+                <li><a href="Tropiko.html">Inicio</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="programas.html">Catálogo</a></li>
+                <li><a href="catering.html">Catering</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="eventos.html">Eventos</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="pedidos.html" class="active">Pedidos</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <h2>Pedidos Anticipados y Suscripción</h2>
+            <p>Personaliza tu orden para recoger en Las Colinas o adquiere un pase mensual de sodas para apoyar nuestro emprendimiento.</p>
+        </section>
+
+        <section class="container">
+            <div class="grid">
+                <div class="row">
+                    <div class="col-12 col-m-5" style="padding: 0.75rem;">
+                        <article style="background: var(--arena); border-radius: 14px;">
+                            <h2>¿Cómo funciona?</h2>
+                            <ol>
+                                <li>Elige el sabor base y el tamaño de tu bebida (12 oz, 16 oz o 20 oz).</li>
+                                <li>Indica la cantidad de vasos que deseas ordenar (mínimo 1, máximo 30 por pedido web).</li>
+                                <li>Selecciona si deseas recoger en nuestro punto de Las Colinas (junto a OchoOcho) o envío local.</li>
+                                <li>Confirmaremos tu orden al instante por WhatsApp.</li>
+                            </ol>
+                            <p><strong>Métodos de pago aceptados:</strong> Efectivo al recibir, transferencia bancaria (BAC / Ficohsa) y enlace de pago.</p>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-m-7" style="padding: 0.75rem;">
+                        <h2>Formulario de Pedido en Línea</h2>
+                        <form id="registerForm" action="pedidos.html" method="GET" novalidate>
+                            <div class="field">
+                                <label for="txtCliente">Nombre de quien recoge / recibe:</label>
+                                <input type="text" required name="txtCliente" id="txtCliente" placeholder="Ej. María Fernanda" />
+                            </div>
+                            <div class="field">
+                                <label for="txtCorreoPedido">Correo de Confirmación:</label>
+                                <input type="email" required name="txtCorreoPedido"
+                                    pattern="^((?!\.)[\w\-_.]*[^.])(@\w+)(\.\w+(\.\w+)?[^.\W])$"
+                                    data-error="Ingresa un correo válido para recibir tu comprobante"
+                                    id="txtCorreoPedido" placeholder="cliente@correo.com" />
+                            </div>
+                            <div class="field">
+                                <label for="cmbSabor">Sabor Tropical Base:</label>
+                                <select name="cmbSabor" id="cmbSabor">
+                                    <option value="Verde boom">Verde boom (Manzana)</option>
+                                    <option value="Berry Blush">Berry Blush (Fresa)</option>
+                                    <option value="Mango Loco">Mango Loco (Mango)</option>
+                                    <option value="Peach Sunset">Peach Sunset (Durazno)</option>
+                                    <option value="Purple Waves">Purple Waves (Arándano)</option>
+                                </select>
+                            </div>
+                            <div class="field">
+                                <label for="cmbTamano">Tamaño del Vaso:</label>
+                                <select name="cmbTamano" id="cmbTamano">
+                                    <option value="12 oz">Chica - 12 oz (L45.00)</option>
+                                    <option value="16 oz" selected>Mediana - 16 oz (L60.00)</option>
+                                    <option value="20 oz">Grande - 20 oz (L70.00)</option>
+                                </select>
+                            </div>
+                            <div class="field">
+                                <label for="intCantidad">Cantidad de Bebidas (1 - 30):</label>
+                                <input type="number" required name="intCantidad"
+                                    min="1" max="30" step="1"
+                                    data-error="La cantidad debe estar entre 1 y 30 sodas"
+                                    id="intCantidad" placeholder="Ej. 2" />
+                            </div>
+                            <fieldset style="border: 1px solid #cbbba0; border-radius: 9px; padding: 0.75rem;">
+                                <legend style="font-weight: 700; color: var(--tropical);">Extras Opcionales</legend>
+                                <label><input type="checkbox" name="extGomitas" value="Gomitas" /> Agregar Gomitas (+L10.00)</label>
+                                <label><input type="checkbox" name="extChamoy" value="Chamoy" /> Agregar Chamoy (+L5.00)</label>
+                                <label><input type="checkbox" name="extDobleSyrup" value="Doble Syrup" /> Doble Syrup (+L5.00)</label>
+                                <label><input type="checkbox" name="extTajin" value="Borde de Tajín" /> Con Borde de Tajín (SIN COSTO)</label>
+                            </fieldset>
+                            <div class="field">
+                                <button class="btn" type="submit" name="btnOrdenar">Confirmar Pedido</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <aside class="loader">
+        <div class="spinner">&nbsp;</div>
+    </aside>
+
+    <footer>
+        <div class="footer-brand">
+            <img src="imgs/Logo.jpg" alt="Logo de Tropiko" />
+            <h3>Tropiko</h3>
+            <p>Sodas artesanales personalizables.</p>
+            <p>Las Colinas, Tegucigalpa, Honduras</p>
+            <p class="footer-copy">Copyright &copy; 2026 Tropiko</p>
+        </div>
+        <div class="footer-social">
+            <h3>Síguenos</h3>
+            <ul>
+                <li><a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a></li>
+                <li><a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a></li>
+                <li><a href="https://tiktok.com" target="_blank" rel="noopener">TikTok</a></li>
+                <li><a href="https://wa.me/50400000000" target="_blank" rel="noopener">WhatsApp</a></li>
+            </ul>
+        </div>
+        <nav class="footer-nav" aria-label="Menú secundario">
+            <h3>Navegación</h3>
+            <ul>
+                <li><a href="Tropiko.html">Inicio</a></li>
+                <li><a href="nosotros.html">Acerca de Nosotros</a></li>
+                <li><a href="programas.html">Catálogo y Programas</a></li>
+                <li><a href="catering.html">Eventos y Catering</a></li>
+                <li><a href="galeria.html">Galería de Fotos</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="eventos.html">Calendario de Eventos</a></li>
+                <li><a href="contacto.html">Contáctenos</a></li>
+                <li><a href="pedidos.html">Pedidos en Línea</a></li>
+                <li><a href="faq.html">Preguntas Frecuentes</a></li>
+            </ul>
+        </nav>
+    </footer>
+</body>
+
+</html>
