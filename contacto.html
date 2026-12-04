@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <title>Contáctenos | Tropiko</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/grid.css" />
+    <script src="javascript/script.js"></script>
+    <script src="javascript/validator.js"></script>
+</head>
+
+<body>
+    <header>
+        <div class="brand-section">
+            <button type="button" class="hmb-button" aria-label="Abrir menú">
+                <div></div>
+                <div></div>
+                <div></div>
+            </button>
+            <a href="Tropiko.html" class="brand-link">
+                <img src="imgs/Logo.jpg" alt="Logo de Tropiko" />
+                <h1>Tropiko</h1>
+            </a>
+        </div>
+        <nav class="hidden">
+            <ul>
+                <li><a href="Tropiko.html">Inicio</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="programas.html">Catálogo</a></li>
+                <li><a href="catering.html">Catering</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="eventos.html">Eventos</a></li>
+                <li><a href="contacto.html" class="active">Contacto</a></li>
+                <li><a href="pedidos.html">Pedidos</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <h2>Contáctenos</h2>
+            <p>¿Quieres cotizar nuestra barra móvil para tu evento o tienes alguna consulta? Escríbenos o visítanos en Las Colinas.</p>
+        </section>
+
+       <section class="container">
+            <div class="grid">
+                <div class="row">
+                    <div class="col-12 col-m-6" style="padding: 0.75rem;">
+                        <h2>Nuestra Ubicación</h2>
+                        <div class="info-card" style="background-color: #fff; padding: 1.75rem; border-radius: 14px; border: 2px solid var(--arena); box-shadow: 0 4px 14px rgba(1, 79, 61, 0.1);">
+                            <p style="margin-top: 0;"><strong>Dirección:</strong> Col. Las Colinas, cerca de Mall Plaza Miraflores, Tegucigalpa, Honduras (junto a OchoOcho).</p>
+                            <p><strong>Horario de Atención:</strong> Lunes a Sábado de 11:00 AM a 7:00 PM.</p>
+                            <p><strong>Teléfono / WhatsApp:</strong> +504 0000-0000</p>
+                            <p><strong>Correo:</strong> contacto@tropikohn.com</p>
+                            <div style="margin-top: 1rem;">
+    <img class="full-img" src="imgs/Mapa.jpeg" alt="Mapa de ubicación de Tropiko en Las Colinas" />
+</div>
+                      </div>
+                    </div>
+
+                    <div class="col-12 col-m-6" style="padding: 0.75rem;">
+                        <h2>Envíanos un Mensaje</h2>
+                        <form id="registerForm" action="contacto.html" method="GET" novalidate>
+                            <div class="field">
+                                <label for="txtNombre">Nombre Completo:</label>
+                                <input type="text" required name="txtNombre" id="txtNombre" placeholder="Tu nombre completo" />
+                            </div>
+                            <div class="field">
+                                <label for="txtEmail">Correo Electrónico:</label>
+                                <input type="email" required name="txtEmail"
+                                    pattern="^((?!\.)[\w\-_.]*[^.])(@\w+)(\.\w+(\.\w+)?[^.\W])$"
+                                    data-error="Ingresa un correo electrónico válido (ej. nombre@correo.com)"
+                                    id="txtEmail" placeholder="correo@ejemplo.com" />
+                            </div>
+                            <div class="field">
+                                <label for="txtTelefono">Teléfono (8 dígitos):</label>
+                                <input type="text" required name="txtTelefono"
+                                    pattern="^[0-9]{4}-?[0-9]{4}$"
+                                    data-error="Ingresa un teléfono válido de 8 dígitos (ej. 9999-9999)"
+                                    id="txtTelefono" placeholder="9999-9999" />
+                            </div>
+                            <div class="field">
+                                <label for="cmbMotivo">Motivo de Consulta:</label>
+                                <select name="cmbMotivo" id="cmbMotivo">
+                                    <option value="consulta">Consulta General</option>
+                                    <option value="evento">Cotización de Evento / Catering</option>
+                                    <option value="feria">Invitación a Feria o Bazar</option>
+                                    <option value="sugerencia">Sugerencia de Nuevo Sabor</option>
+                                </select>
+                            </div>
+                            <div class="field">
+                                <label for="txtMensaje">Mensaje:</label>
+                                <textarea name="txtMensaje" id="txtMensaje" rows="4" placeholder="Cuéntanos los detalles de tu consulta o evento..."></textarea>
+                            </div>
+                            <div class="field">
+                                <button class="btn" name="btnEnviar" type="submit">Enviar Mensaje</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <aside class="loader">
+        <div class="spinner">&nbsp;</div>
+    </aside>
+
+    <footer>
+        <div class="footer-brand">
+            <img src="imgs/Logo.jpg" alt="Logo de Tropiko" />
+            <h3>Tropiko</h3>
+            <p>Sodas artesanales personalizables.</p>
+            <p>Las Colinas, Tegucigalpa, Honduras</p>
+            <p class="footer-copy">Copyright &copy; 2026 Tropiko</p>
+        </div>
+        <div class="footer-social">
+            <h3>Síguenos</h3>
+            <ul>
+                <li><a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a></li>
+                <li><a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a></li>
+                <li><a href="https://tiktok.com" target="_blank" rel="noopener">TikTok</a></li>
+                <li><a href="https://wa.me/50400000000" target="_blank" rel="noopener">WhatsApp</a></li>
+            </ul>
+        </div>
+        <nav class="footer-nav" aria-label="Menú secundario">
+            <h3>Navegación</h3>
+            <ul>
+                <li><a href="Tropiko.html">Inicio</a></li>
+                <li><a href="nosotros.html">Acerca de Nosotros</a></li>
+                <li><a href="programas.html">Catálogo y Programas</a></li>
+                <li><a href="catering.html">Eventos y Catering</a></li>
+                <li><a href="galeria.html">Galería de Fotos</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="eventos.html">Calendario de Eventos</a></li>
+                <li><a href="contacto.html">Contáctenos</a></li>
+                <li><a href="pedidos.html">Pedidos en Línea</a></li>
+                <li><a href="faq.html">Preguntas Frecuentes</a></li>
+            </ul>
+        </nav>
+    </footer>
+</body>
+
+</html>
