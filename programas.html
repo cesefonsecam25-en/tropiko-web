@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <title>Catálogo y Armador | Tropiko</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/grid.css" />
+    <script src="javascript/script.js"></script>
+    <script src="javascript/sistema_tropiko.js"></script>
+</head>
+
+<body>
+    <header>
+        <div class="brand-section">
+            <button type="button" class="hmb-button" aria-label="Abrir menú">
+                <div></div>
+                <div></div>
+                <div></div>
+            </button>
+            <a href="Tropiko.html" class="brand-link">
+                <img src="imgs/Logo.jpg" alt="Logo de Tropiko" />
+                <h1>Tropiko</h1>
+            </a>
+        </div>
+        <nav class="hidden">
+            <ul>
+                <li><a href="Tropiko.html">Inicio</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="programas.html" class="active">Catálogo</a></li>
+                <li><a href="catering.html">Catering</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="eventos.html">Eventos</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="pedidos.html">Pedidos</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="armador-tropiko">
+        <section class="page-banner">
+            <h2>Arma tu Soda Artesanal</h2>
+            <p>Selecciona tu sabor base, tamaño y extras. Puedes agregar múltiples bebidas distintas a tu pedido.</p>
+        </section>
+
+        <section class="container">
+            <h2>1. Elige tu Sabor Base</h2>
+            <div class="grid">
+                <div class="row" id="lista-sabores-db"></div>
+            </div>
+
+            <div class="grid" style="margin-top: 1.5rem;">
+                <div class="row">
+                    <div class="col-12 col-m-6" style="padding: 0.5rem;">
+                        <h2>2. Selecciona el Tamaño</h2>
+                        <div id="lista-tamanos-db"></div>
+                    </div>
+                    <div class="col-12 col-m-6" style="padding: 0.5rem;">
+                        <h2>3. Agrega Toppings y Extras</h2>
+                        <div id="lista-extras-db"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div style="background: #fff; border: 2px solid var(--tropical); border-radius: 14px; padding: 1.25rem; margin-top: 1.5rem;">
+                <h3>Resumen de Bebida Actual</h3>
+                <p id="detalle-seleccion-actual">Cargando selección...</p>
+                <p><strong>Precio Unitario:</strong> <span id="precio-unitario-actual">L 55.00</span></p>
+                <p id="aviso-agregado" style="display: none; color: var(--tropical); font-weight: 700;"></p>
+                <div style="margin-top: 1rem; display: flex; gap: 0.75rem; flex-wrap: wrap;">
+                    <button type="button" class="btn" id="btn-agregar-carrito">Agregar al Carrito</button>
+                    <a class="btn" href="pedidos.html">Ver Carrito y Facturar (<span id="contador-carrito-catalogo">0</span>)</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <aside class="loader">
+        <div class="spinner">&nbsp;</div>
+    </aside>
+
+    <footer>
+        <div class="footer-brand">
+            <img src="imgs/Logo.jpg" alt="Logo de Tropiko" />
+            <h3>Tropiko</h3>
+            <p>Sodas artesanales personalizables.</p>
+            <p>Las Colinas, Tegucigalpa, Honduras</p>
+            <p class="footer-copy">Copyright &copy; 2026 Tropiko</p>
+        </div>
+        <div class="footer-social">
+            <h3>Síguenos</h3>
+            <ul>
+                <li><a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a></li>
+                <li><a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a></li>
+                <li><a href="https://tiktok.com" target="_blank" rel="noopener">TikTok</a></li>
+                <li><a href="https://wa.me/50400000000" target="_blank" rel="noopener">WhatsApp</a></li>
+            </ul>
+        </div>
+        <nav class="footer-nav" aria-label="Menú secundario">
+            <h3>Navegación</h3>
+            <ul>
+                <li><a href="Tropiko.html">Inicio</a></li>
+                <li><a href="nosotros.html">Acerca de Nosotros</a></li>
+                <li><a href="programas.html">Catálogo y Programas</a></li>
+                <li><a href="catering.html">Eventos y Catering</a></li>
+                <li><a href="galeria.html">Galería de Fotos</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="eventos.html">Calendario de Eventos</a></li>
+                <li><a href="contacto.html">Contáctenos</a></li>
+                <li><a href="pedidos.html">Pedidos en Línea</a></li>
+                <li><a href="faq.html">Preguntas Frecuentes</a></li>
+            </ul>
+        </nav>
+    </footer>
+</body>
+
+</html>

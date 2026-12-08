@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <title>Pedidos y Facturación | Tropiko</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/grid.css" />
+    <script src="javascript/script.js"></script>
+    <script src="javascript/sistema_tropiko.js"></script>
+</head>
+
+<body>
+    <header>
+        <div class="brand-section">
+            <button type="button" class="hmb-button" aria-label="Abrir menú">
+                <div></div>
+                <div></div>
+                <div></div>
+            </button>
+            <a href="Tropiko.html" class="brand-link">
+                <img src="imgs/Logo.jpg" alt="Logo de Tropiko" />
+                <h1>Tropiko</h1>
+            </a>
+        </div>
+        <nav class="hidden">
+            <ul>
+                <li><a href="Tropiko.html">Inicio</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="programas.html">Catálogo</a></li>
+                <li><a href="catering.html">Catering</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="eventos.html">Eventos</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="pedidos.html" class="active">Pedidos</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="sistema-pedidos-tropiko">
+        <section class="page-banner">
+            <h2>Pedidos en Línea y Facturación</h2>
+            <p>Revisa tu carrito, elige entrega a domicilio o recoger en Las Colinas y obtén tu factura comercial al instante.</p>
+        </section>
+
+        <section class="container">
+            <div id="panel-tracker-vivo" style="display: none;"></div>
+            <div id="panel-factura-sar" style="display: none;"></div>
+
+            <div class="grid">
+                <div class="row">
+                    <div class="col-12 col-l-7" style="padding: 0.5rem;">
+                        <h2>Detalle de tu Carrito</h2>
+                        <div class="table-responsive">
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Bebida</th>
+                                        <th>Extras</th>
+                                        <th>Cantidad</th>
+                                        <th>Subtotal</th>
+                                        <th>Acción</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="tbody-carrito"></tbody>
+                            </table>
+                        </div>
+                        <div style="margin-top: 1rem;">
+                            <a class="btn" href="programas.html">Agregar otra soda</a>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-l-5" style="padding: 0.5rem;">
+                        <form id="form-checkout-tropiko" style="background: #fff; padding: 1.25rem; border-radius: 14px; border: 1px solid #d8c9a8;">
+                            <h2>Datos de Entrega y Factura</h2>
+
+                            <label for="zona-entrega">Modalidad y Zona de Entrega:</label>
+                            <select id="zona-entrega" required></select>
+
+                            <label for="cliente-nombre">Nombre Completo / Razón Social:</label>
+                            <input type="text" id="cliente-nombre" placeholder="Ej. María Fernanda López" required />
+
+                            <label for="cliente-rtn">RTN (Opcional - dejar vacío para Consumidor Final):</label>
+                            <input type="text" id="cliente-rtn" placeholder="0801-1999-123456" />
+
+                            <label for="cliente-telefono">Teléfono / WhatsApp:</label>
+                            <input type="tel" id="cliente-telefono" placeholder="9988-7766" required />
+
+                            <label for="cliente-direccion">Dirección Exacta (si es Delivery):</label>
+                            <input type="text" id="cliente-direccion" placeholder="Colonia, bloque, referencia" />
+
+                            <label for="metodo-pago">Método de Pago:</label>
+                            <select id="metodo-pago">
+                                <option value="Efectivo contra entrega">Efectivo contra entrega</option>
+                                <option value="Transferencia BAC / Ficohsa">Transferencia BAC / Ficohsa</option>
+                                <option value="Tarjeta / Compra Click">Tarjeta / Compra Click</option>
+                            </select>
+
+                            <div style="margin: 1rem 0; padding-top: 0.75rem; border-top: 1px solid #d8c9a8;">
+                                <p>Importe Gravado: <strong id="resumen-subtotal">L 0.00</strong></p>
+                                <p>ISV (15%): <strong id="resumen-isv">L 0.00</strong></p>
+                                <p>Costo de Envío: <strong id="resumen-envio">L 0.00</strong></p>
+                                <h3>Total a Pagar: <span id="resumen-total">L 0.00</span></h3>
+                            </div>
+
+                            <button type="submit" class="btn">Confirmar Pedido y Emitir Factura</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="catalogo">
+            <div class="container">
+                <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; margin-bottom: 1rem;">
+                    <h2>Panel de Barra y Administración (Base de Datos JSON)</h2>
+                    <button type="button" class="btn" id="btn-descargar-json">Descargar Respaldo JSON</button>
+                </div>
+
+                <h3>Control de Disponibilidad de Sabores</h3>
+                <div class="grid" style="margin-bottom: 1.5rem;">
+                    <div class="row" id="control-inventario-db"></div>
+                </div>
+
+                <h3>Comandas y Facturas Emitidas</h3>
+                <div class="table-responsive">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Orden / Factura</th>
+                                <th>Cliente</th>
+                                <th>Detalle</th>
+                                <th>Total</th>
+                                <th>Estado</th>
+                                <th>Control de Barra</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tbody-monitor-barra"></tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <aside class="loader">
+        <div class="spinner">&nbsp;</div>
+    </aside>
+
+    <footer>
+        <div class="footer-brand">
+            <img src="imgs/Logo.jpg" alt="Logo de Tropiko" />
+            <h3>Tropiko</h3>
+            <p>Sodas artesanales personalizables.</p>
+            <p>Las Colinas, Tegucigalpa, Honduras</p>
+            <p class="footer-copy">Copyright &copy; 2026 Tropiko</p>
+        </div>
+        <div class="footer-social">
+            <h3>Síguenos</h3>
+            <ul>
+                <li><a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a></li>
+                <li><a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a></li>
+                <li><a href="https://tiktok.com" target="_blank" rel="noopener">TikTok</a></li>
+                <li><a href="https://wa.me/50400000000" target="_blank" rel="noopener">WhatsApp</a></li>
+            </ul>
+        </div>
+        <nav class="footer-nav" aria-label="Menú secundario">
+            <h3>Navegación</h3>
+            <ul>
+                <li><a href="Tropiko.html">Inicio</a></li>
+                <li><a href="nosotros.html">Acerca de Nosotros</a></li>
+                <li><a href="programas.html">Catálogo y Programas</a></li>
+                <li><a href="catering.html">Eventos y Catering</a></li>
+                <li><a href="galeria.html">Galería de Fotos</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="eventos.html">Calendario de Eventos</a></li>
+                <li><a href="contacto.html">Contáctenos</a></li>
+                <li><a href="pedidos.html">Pedidos en Línea</a></li>
+                <li><a href="faq.html">Preguntas Frecuentes</a></li>
+            </ul>
+        </nav>
+    </footer>
+</body>
+
+</html>
